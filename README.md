@@ -1,4 +1,4 @@
-# FIA-WorldCup2030-Transport
+# WorldCup2030 Transport Optimization
 Optimization of public transport for the FIFA World Cup 2030 (Portugal, Spain, Morocco)
 
 ## Introduction
