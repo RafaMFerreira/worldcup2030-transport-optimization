@@ -1,6 +1,5 @@
 # FIA-WorldCup2030-Transport
 Optimization of public transport for the FIFA World Cup 2030 (Portugal, Spain, Morocco)
-Fundamentos de Inteligência Artificial
 
 ## Introduction
 The 2030 FIFA World Cup, hosted across Portugal, Spain, and Morocco, presents a massive challenge for public transport systems.  
@@ -44,5 +43,5 @@ Two datasets (simulated via AI for realism):
 ## Authors
 - Diana Borges  
 - João Duarte  
-- Maria Eduarda Ferreira  
-- Rafael Ferreira  
+- [Mª Eduarda Ferreira](https://github.com/Eduarda-Ferreiraa)
+- [Rafael Ferreira](https://github.com/RafaMFerreira)
